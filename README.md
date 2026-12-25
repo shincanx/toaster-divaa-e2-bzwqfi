@@ -14,3 +14,5 @@ Run locally:
 python3 -P -s main.py
 cat entry.txt
 ```
+
+Bounty: https://make.fun/bounty/u-zbgdsb-the-funniest-one-line-excuse-your-toaster-43c50076

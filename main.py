@@ -65,8 +65,6 @@ def output_path():
 def main():
     """Write the single-line excuse plus its trailing newline."""
     path = output_path()
-    parent = os.path.dirname(os.path.abspath(path))
-    os.makedirs(parent, exist_ok=True)
     with open(path, "w", encoding="utf-8", newline="\n") as handle:
         handle.write(ENTRY + "\n")
 
